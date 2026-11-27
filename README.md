@@ -22,61 +22,6 @@ An LLM-powered resume screening system that automatically extracts candidate inf
 - **Environment Management:** uv
 - **Environment Variables:** python-dotenv
 
-## Project Structure
-
-```text
-Resume-Parser-using-LLM/
-│
-├── parser/
-│   ├── Resumes/
-│   │   ├── resume1.pdf
-│   │   └── resume2.docx
-│   │
-│   ├── resume_parser.py
-│   ├── pyproject.toml
-│   ├── uv.lock
-│   ├── .env
-│   └── .gitignore
-│
-└── README.md
-```
-
-## Installation & Setup
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/YOUR_USERNAME/Resume-Parser-using-LLM.git
-cd Resume-Parser-using-LLM/parser
-```
-
-### 2. Install Dependencies
-
-Make sure Python and uv are installed.
-
-```bash
-uv sync
-```
-
-### 3. Configure API Key
-
-Create a `.env` file inside the `parser` directory:
-
-```env
-GROQ_API_KEY=your_groq_api_key
-```
-
-Get your API key from [Groq Console](https://console.groq.com/).
-
-### 4. Add Resumes
-
-Create a folder named `Resumes` and place candidate resumes in PDF or DOCX format.
-
-### 5. Run the Project
-
-```bash
-uv run resume_parser.py
-```
 
 ## How It Works
 
@@ -99,7 +44,3 @@ uv run resume_parser.py
 **Pranav Makwana**
 
 M.Tech in Artificial Intelligence | IIT Roorkee
-
----
-
-*This project is developed to explore the application of Large Language Models in automated resume screening and intelligent candidate matching.*
